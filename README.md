@@ -88,3 +88,5 @@ The frontend's `socketService` connects to the backend Socket.IO server for live
 ---
 
 This repository is the portfolio overview. Application code lives in the linked frontend and backend repositories.
+
+**[Explore the live Staybnb site →](https://staybnb-backend-t1tb.onrender.com/stay)**
