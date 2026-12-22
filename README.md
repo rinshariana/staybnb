@@ -6,7 +6,6 @@ A full-stack accommodation booking application for discovering places to stay. S
 
 ## Video walkthrough
 
-A 15-second tour of destination search, filtered results, a property gallery, and the reservation panel.
 
 https://github.com/user-attachments/assets/d5495422-a097-4577-b973-5775c64238d8
 
