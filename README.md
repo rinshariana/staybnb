@@ -51,6 +51,28 @@ The server also supports Socket.IO connections and image uploads through Cloudin
 
 The frontend and backend are maintained in separate repositories. This repository is the portfolio overview and contains the project presentation assets.
 
+## Architecture
+
+```mermaid
+flowchart LR
+    Browser[Visitor browser] --> React[React frontend]
+    React -->|HTTP requests| Express[Express API]
+    React <-->|Realtime events| Socket[Socket.IO server]
+    Express --> MongoDB[(MongoDB)]
+    Express -->|Image uploads| Cloudinary[Cloudinary]
+
+    subgraph FrontendRepo[Frontend repository]
+        React
+    end
+
+    subgraph BackendRepo[Backend repository]
+        Express
+        Socket
+    end
+```
+
+The React application runs in the visitor's browser. The backend serves its API and Socket.IO connections, stores application data in MongoDB, and sends uploaded images to Cloudinary. In production, the Express server also serves the built frontend.
+
 ## Source code
 
 - [Frontend repository](https://github.com/noykatzav/staybnb-frontend)
