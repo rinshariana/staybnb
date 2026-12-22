@@ -4,6 +4,8 @@ Staybnb is a full-stack accommodation booking application. Guests can discover p
 
 [**Live site**](https://staybnb-backend-t1tb.onrender.com/stay) · [**Frontend source**](https://github.com/noykatzav/staybnb-frontend) · [**Backend source**](https://github.com/noykatzav/staybnb-backend)
 
+*Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.*
+
 ## Highlights
 
 - Search stays by destination, dates, guests, and property preferences; compare results in a list and on a map.
@@ -90,3 +92,5 @@ The frontend's `socketService` connects to the backend Socket.IO server for live
 This repository is the portfolio overview. Application code lives in the linked frontend and backend repositories.
 
 **[Explore the live Staybnb site →](https://staybnb-backend-t1tb.onrender.com/stay)**
+
+*Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.*
