@@ -21,6 +21,18 @@ A full-stack accommodation booking application for discovering places to stay. S
 - **Manage stays and trips:** The application includes authentication, booking flows, and hosting pages backed by a dedicated API.
 - **Stay in sync:** The frontend uses shared application state and communicates with the backend through HTTP and Socket.IO.
 
+## Frontend
+
+The [frontend](https://github.com/noykatzav/staybnb-frontend) is a React application built with Vite. It turns the stay catalogue into a responsive browsing experience: guests can search by destination, dates, and party size, compare listings, inspect property galleries and reviews, and move into reservation and trip flows. Separate hosting pages support listing management.
+
+React Router organizes the guest and host pages, while Redux manages shared stay, order, user, and interface state. A service layer keeps API calls separate from components and provides a local data mode for development. The interface is styled with CSS and reusable components.
+
+## Backend
+
+The [backend](https://github.com/noykatzav/staybnb-backend) is a Node.js and Express API backed by MongoDB. It handles stay search and pagination, listing records, user accounts, authentication, orders, and stay reviews. Its routes separate request handling from the services that access data, making the application easier to extend and maintain.
+
+The server also supports Socket.IO connections and image uploads through Cloudinary. In production, it serves the built frontend alongside the API, giving visitors one address for the live application.
+
 ## Technology
 
 | Layer | Tools |
