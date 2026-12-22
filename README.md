@@ -33,6 +33,14 @@ The [backend](https://github.com/noykatzav/staybnb-backend) is a Node.js and Exp
 
 The server also supports Socket.IO connections and image uploads through Cloudinary. In production, it serves the built frontend alongside the API, giving visitors one address for the live application.
 
+## Engineering challenge: responsive search header
+
+**Challenge.** The search form needed to keep destination, dates, and guests easy to reach without taking up valuable space as visitors browsed listings. The desktop layout also did not fit the same interaction well on a phone.
+
+**Approach.** I built a header that changes from an expanded search form to a compact sticky search bar on scroll and opens the selected field when visitors return to it. For mobile, I added a dedicated search dialog and bottom navigation. I extracted the transition behavior into a reusable hook and handled Escape, Tab navigation, focus return, and reduced-motion preferences.
+
+**Result.** Visitors can continue searching from the listings or details pages on desktop and mobile, while the header leaves more room for the properties themselves. The work is documented in the [sticky header](https://github.com/noykatzav/staybnb-frontend/commit/d0164ec), [mobile search](https://github.com/noykatzav/staybnb-frontend/commit/d57be6c), and [animation refactor](https://github.com/noykatzav/staybnb-frontend/commit/b7f9cf0) commits.
+
 ## Technology
 
 | Layer | Tools |
