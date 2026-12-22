@@ -8,7 +8,7 @@ Staybnb is a full-stack accommodation booking application. Guests can discover p
 
 - [Explore backend →](https://github.com/noykatzav/staybnb-backend)
 
-> <sub>Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.</sub>
+> Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.
 
 ## Highlights
 
@@ -97,4 +97,4 @@ This repository is the portfolio overview. Application code lives in the linked 
 
 **[Explore the live Staybnb site →](https://staybnb-backend-t1tb.onrender.com/stay)**
 
-> <sub>Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.</sub>
+> Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.
