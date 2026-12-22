@@ -11,9 +11,9 @@ https://github.com/user-attachments/assets/d5495422-a097-4577-b973-5775c64238d8
 
 ## Preview
 
-### Explore stays
+### Explore stays on the map
 
-![Staybnb listing page showing search and accommodation cards](assets/staybnb-listings.png)
+![Staybnb search results for London with accommodation cards and an interactive map](assets/staybnb-map-search.png)
 
 ### View a property
 
