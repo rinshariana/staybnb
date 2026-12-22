@@ -1,27 +1,41 @@
 # Staybnb
 
-Staybnb is a full-stack accommodation booking application for exploring places to stay. Visitors can search listings, browse property details and reviews, and manage reservations through a responsive interface.
+A full-stack accommodation booking application for discovering places to stay. Staybnb brings property search, listing details, reviews, and reservations into a responsive guest experience, with a separate hosting area for managing activity.
 
-**[Explore the live site](https://staybnb-backend-t1tb.onrender.com/stay)**
+[**Explore the live site →**](https://staybnb-backend-t1tb.onrender.com/stay) · [**Watch the short demo →**](assets/staybnb-demo.webm)
 
-## Project links
+## Preview
 
-| Part | Link |
-| --- | --- |
-| Live application | [Open Staybnb](https://staybnb-backend-t1tb.onrender.com/stay) |
-| Frontend source | [staybnb-frontend](https://github.com/noykatzav/staybnb-frontend) |
-| Backend source | [staybnb-backend](https://github.com/noykatzav/staybnb-backend) |
+### Explore stays
 
-## Highlights
+![Staybnb listing page showing search and accommodation cards](assets/staybnb-listings.png)
 
-- Search and browse accommodation listings with filters and pagination.
-- View property photos, details, availability, and reviews.
-- Sign in to manage bookings and hosting activity.
+### View a property
+
+![Staybnb property page showing the photo gallery and reservation panel](assets/staybnb-details.png)
+
+## What the application does
+
+- **Discover stays:** Browse accommodation cards with photos, ratings, location, capacity, dates, and total price. Search by destination, dates, and guest count.
+- **Explore details:** Open a listing to view its photo gallery, amenities, host information, reviews, and reservation panel.
+- **Manage stays and trips:** The application includes authentication, booking flows, and hosting pages backed by a dedicated API.
+- **Stay in sync:** The frontend uses shared application state and communicates with the backend through HTTP and Socket.IO.
 
 ## Technology
 
-The frontend uses React, Vite, React Router, Redux, and CSS. The backend uses Node.js, Express, MongoDB, and Socket.IO. The frontend and backend source are maintained in separate repositories linked above.
+| Layer | Tools |
+| --- | --- |
+| Frontend | React 18, Vite, React Router, Redux, CSS |
+| Backend | Node.js, Express, MongoDB, Socket.IO |
+| Media | Cloudinary image uploads |
 
-## About this repository
+The frontend and backend are maintained in separate repositories. This repository is the portfolio overview and contains the project presentation assets.
 
-This repository is the portfolio overview for Staybnb. The application code is in the frontend and backend repositories.
+## Source code
+
+- [Frontend repository](https://github.com/noykatzav/staybnb-frontend)
+- [Backend repository](https://github.com/noykatzav/staybnb-backend)
+
+## Try it
+
+Open the [live application](https://staybnb-backend-t1tb.onrender.com/stay), browse the available homes, and select a listing to see its photos, details, reviews, and reservation options.
