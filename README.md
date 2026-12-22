@@ -2,7 +2,13 @@
 
 A full-stack accommodation booking application for discovering places to stay. Staybnb brings property search, listing details, reviews, and reservations into a responsive guest experience, with a separate hosting area for managing activity.
 
-[**Explore the live site →**](https://staybnb-backend-t1tb.onrender.com/stay) · [**Download the short demo (WebM) →**](https://github.com/rinshariana/staybnb/raw/refs/heads/main/assets/staybnb-demo.webm)
+[**Explore the live site →**](https://staybnb-backend-t1tb.onrender.com/stay)
+
+## Video walkthrough
+
+A short tour from the listings page to a property's photos and reservation panel.
+
+https://github.com/user-attachments/assets/a78424ca-710a-4c2e-bf28-0571644312ad
 
 ## Preview
 
