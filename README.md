@@ -9,7 +9,7 @@ Staybnb is a full-stack accommodation booking application. Guests can discover p
 - [Explore frontend →](https://github.com/noykatzav/staybnb-frontend)
 
 - [Explore backend →](https://github.com/noykatzav/staybnb-backend)
-
+---
 
 ## Highlights
 
@@ -30,14 +30,7 @@ https://github.com/user-attachments/assets/d5495422-a097-4577-b973-5775c64238d8
 ### Property details
 
 ![Staybnb property page showing the photo gallery and reservation panel](assets/staybnb-details.png)
-
-## Engineering challenge: responsive search header
-
-**Challenge.** The search form needed to keep destination, dates, and guests easy to reach without taking up valuable space as visitors browsed listings. The desktop layout also did not fit the same interaction well on a phone.
-
-**Approach.** I built a header that changes from an expanded search form to a compact sticky search bar on scroll and opens the selected field when visitors return to it. For mobile, I added a dedicated search dialog and bottom navigation. I extracted the transition behavior into a reusable hook and handled Escape, Tab navigation, focus return, and reduced-motion preferences.
-
-**Result.** Visitors can continue searching from the listings or details pages on desktop and mobile, while the header leaves more room for the properties themselves. See the [sticky header](https://github.com/noykatzav/staybnb-frontend/commit/d0164ec), [mobile search](https://github.com/noykatzav/staybnb-frontend/commit/d57be6c), and [animation refactor](https://github.com/noykatzav/staybnb-frontend/commit/b7f9cf0) commits.
+---
 
 ## Technical overview
 
@@ -92,6 +85,14 @@ The [Express backend](https://github.com/noykatzav/staybnb-backend) validates re
 
 The frontend's `socketService` connects to the backend Socket.IO server for live events. The frontend `uploadService` sends files to the backend upload route, which returns the Cloudinary image URL and dimensions.
 
+---
+## Engineering challenge: responsive search header
+
+**Challenge.** The search form needed to keep destination, dates, and guests easy to reach without taking up valuable space as visitors browsed listings. The desktop layout also did not fit the same interaction well on a phone.
+
+**Approach.** I built a header that changes from an expanded search form to a compact sticky search bar on scroll and opens the selected field when visitors return to it. For mobile, I added a dedicated search dialog and bottom navigation. I extracted the transition behavior into a reusable hook and handled Escape, Tab navigation, focus return, and reduced-motion preferences.
+
+**Result.** Visitors can continue searching from the listings or details pages on desktop and mobile, while the header leaves more room for the properties themselves. See the [sticky header](https://github.com/noykatzav/staybnb-frontend/commit/d0164ec), [mobile search](https://github.com/noykatzav/staybnb-frontend/commit/d57be6c), and [animation refactor](https://github.com/noykatzav/staybnb-frontend/commit/b7f9cf0) commits.
 ---
 
 This repository is the portfolio overview. Application code lives in the linked frontend and backend repositories.
