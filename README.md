@@ -78,6 +78,26 @@ flowchart LR
 
 The React application runs in the visitor's browser. The backend serves its API and Socket.IO connections, stores application data in MongoDB, and sends uploaded images to Cloudinary. In production, the Express server also serves the built frontend.
 
+## How it works
+
+### From search to results
+
+1. The React search header writes destination, dates, guests, and other selections into the URL. `StayIndex` reads those values, applies default dates when needed, and converts a total-price selection into nightly bounds for the query.
+2. The `loadStays` action calls `stayService`. Its entry point selects either a local browser-storage implementation or the remote HTTP implementation. In remote mode, the shared `httpService` sends the filters to `GET /api/stay`.
+3. The Express controller validates the query, and the stay service turns it into MongoDB criteria. It returns a page of up to 20 stays with the total result count and page count. The frontend stores the latest response in Redux and uses the page information for the listings, map, and pagination controls.
+
+### Representative API calls
+
+| Request | Purpose |
+| --- | --- |
+| `GET /api/stay?destination=London&pageIdx=0&pageInfo=true` | Return matching stays and pagination information. |
+| `GET /api/stay/price-range` | Calculate the minimum and maximum nightly prices for the current nonprice search filters. |
+| `GET /api/stay/:id` | Load one property's details and reviews. |
+| `POST /api/order` | Create a reservation for an authenticated guest. |
+| `POST /api/upload` | Accept an image and return its Cloudinary URL and dimensions. |
+
+The frontend's `socketService` connects to the backend's Socket.IO server for live events. Image uploads go through the frontend `uploadService` and the backend upload route before reaching Cloudinary; the browser does not need to upload directly to Cloudinary.
+
 ## Source code
 
 - [Frontend repository](https://github.com/noykatzav/staybnb-frontend)
