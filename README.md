@@ -9,7 +9,6 @@ Staybnb is a full-stack accommodation booking application. Guests can discover p
 - [Explore frontend →](https://github.com/noykatzav/staybnb-frontend)
 
 - [Explore backend →](https://github.com/noykatzav/staybnb-backend)
----
 
 ## Highlights
 
@@ -30,7 +29,6 @@ https://github.com/user-attachments/assets/d5495422-a097-4577-b973-5775c64238d8
 ### Property details
 
 ![Staybnb property page showing the photo gallery and reservation panel](assets/staybnb-details.png)
----
 
 ## Technical overview
 
@@ -93,9 +91,15 @@ The frontend's `socketService` connects to the backend Socket.IO server for live
 **Approach.** I built a header that changes from an expanded search form to a compact sticky search bar on scroll and opens the selected field when visitors return to it. For mobile, I added a dedicated search dialog and bottom navigation. I extracted the transition behavior into a reusable hook and handled Escape, Tab navigation, focus return, and reduced-motion preferences.
 
 **Result.** Visitors can continue searching from the listings or details pages on desktop and mobile, while the header leaves more room for the properties themselves. See the [sticky header](https://github.com/noykatzav/staybnb-frontend/commit/d0164ec), [mobile search](https://github.com/noykatzav/staybnb-frontend/commit/d57be6c), and [animation refactor](https://github.com/noykatzav/staybnb-frontend/commit/b7f9cf0) commits.
----
 
-This repository is the portfolio overview. Application code lives in the linked frontend and backend repositories.
+
+> This repository is the portfolio overview. Application code lives in the linked frontend and backend repositories.
+
+- [Explore frontend →](https://github.com/noykatzav/staybnb-frontend)
+
+- [Explore backend →](https://github.com/noykatzav/staybnb-backend)
+
+---
 
 **[Explore the live Staybnb site →](https://staybnb-backend-t1tb.onrender.com/stay)**
 
